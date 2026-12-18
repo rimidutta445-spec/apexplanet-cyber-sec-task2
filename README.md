@@ -3,7 +3,7 @@
 
 **Internship Program:** ApexPlanet Cybersecurity & Ethical Hacking (60-Day Program)  
 **Timeline:** Days 13–24  
-**Author:** Sibbrata Sasmal  
+**Author:** Ayantika Dutta 
 
 ## Lab Environment
 * **Attacker Machine:** Kali Linux
